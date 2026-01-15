@@ -4,14 +4,19 @@
 
 Methods
 
-* SetColorModulation ( r: number, g: number, b: number )
+* SetColorModulation ( r: **number**, g: **number**, b: **number** )
 
-* GetColorModulation ( ): number r, number g, number b
+* GetColorModulation ( )
+  * returns `number r, number g, number b`
+  * example: `local r, g, b = mat:GetColorModulation()`
 
-* SetMaterialVarFlag ( flag: integer, active: bool )
+* SetMaterialVarFlag ( flag: **integer**, active: **bool** )
 
-* GetMaterialVarFlag ( flag: integer ): bool
+* GetMaterialVarFlag ( flag: **integer** )
+  * returns `bool`
 
-* GetTextureGroupName ( ): string
+* GetTextureGroupName ( )
+  * returns `string`
 
-* GetName ( ): string
+* GetName ( )
+  * returns `string`
