@@ -94,3 +94,38 @@ All methods return `nil` if the entity is invalid
 
 * GetPlayerResources
   * return `PlayerResources`
+
+---
+
+# PlayerResources
+
+Not a real class
+
+Fields
+
+* m_iTotalScore
+* m_iMaxHealth
+* m_iMaxBuffedHealth
+* m_iPlayerClass
+* m_bArenaSpectator
+* m_iActiveDominations
+* m_flNextRespawnTime
+* m_iChargeLevel
+* m_iDamage
+* m_iDamageAssist
+* m_iDamageBoss
+* m_iHealing
+* m_iHealingAssist
+* m_iDamageBlocked
+* m_iCurrencyCollected
+* m_iBonusPoints
+* m_iPlayerLevel
+* m_iStreaks
+* m_iUpgradeRefundCredits
+* m_iBuybackCredits
+* m_iPartyLeaderRedTeamIndex
+* m_iPartyLeaderBlueTeamIndex
+* m_iEventTeamStatus
+* m_iPlayerClassWhenKilled
+* m_iConnectionState
+* m_flConnectTime
