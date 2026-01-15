@@ -1,7 +1,7 @@
 1. [Material](#Material)
 2. [Entity](#Entity)
 
-## Material
+# Material
 
 Methods
 
@@ -24,7 +24,7 @@ Methods
 
 ---
 
-## Entity
+# Entity
 
 Methods
 
