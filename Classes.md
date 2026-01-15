@@ -2,7 +2,7 @@
 
 ## Material
 
-#### Methods
+Methods
 
 * SetColorModulation ( r: number, g: number, b: number )
 
